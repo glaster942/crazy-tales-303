@@ -1,0 +1,73 @@
+```html
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Crazy Tales 303</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+    h1, h2 { color: #111; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy – Crazy Tales 303</h1>
+  <p><strong>Ultimo aggiornamento:</strong> 9 dicembre 2026</p>
+
+  <h2>1. Titolare e contatti</h2>
+  <p>Crazy Tales 303 è un progetto dedicato alla creazione e pubblicazione di contenuti digitali. Per domande relative alla privacy è possibile contattare il gestore del progetto tramite i canali ufficiali di Crazy Tales 303.</p>
+
+  <h2>2. Dati trattati</h2>
+  <p>La versione attuale di Crazy Tales Factory consente all'utente di inserire e salvare localmente sul proprio computer i collegamenti ai profili social TikTok e Instagram.</p>
+  <p>Questa versione non effettua l'accesso agli account social e non raccoglie automaticamente statistiche, credenziali o dati personali tramite le API delle piattaforme.</p>
+
+  <h2>3. Conservazione dei dati</h2>
+  <p>I collegamenti inseriti vengono conservati localmente nell'ambiente in cui viene utilizzata l'applicazione. Non vengono inviati automaticamente a Crazy Tales 303 tramite un server centrale.</p>
+
+  <h2>4. Servizi di terze parti</h2>
+  <p>TikTok e Instagram sono piattaforme indipendenti, soggette alle rispettive informative sulla privacy e condizioni d'uso.</p>
+
+  <h2>5. Modifiche future</h2>
+  <p>Qualora vengano introdotte funzionalità di collegamento tramite API ufficiali, questa informativa sarà aggiornata per descrivere i dati richiesti, le finalità, le modalità di trattamento e i tempi di conservazione.</p>
+
+  <h2>6. Diritti degli utenti</h2>
+  <p>Per richieste relative ai dati trattati nell'ambito del progetto, è possibile contattare il gestore tramite i canali ufficiali di Crazy Tales 303.</p>
+</body>
+</html>
+``````html
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Crazy Tales 303</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 850px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+    h1, h2 { color: #111; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy – Crazy Tales 303</h1>
+  <p><strong>Ultimo aggiornamento:</strong> 9 dicembre 2026</p>
+
+  <h2>1. Titolare e contatti</h2>
+  <p>Crazy Tales 303 è un progetto dedicato alla creazione e pubblicazione di contenuti digitali. Per domande relative alla privacy è possibile contattare il gestore del progetto tramite i canali ufficiali di Crazy Tales 303.</p>
+
+  <h2>2. Dati trattati</h2>
+  <p>La versione attuale di Crazy Tales Factory consente all'utente di inserire e salvare localmente sul proprio computer i collegamenti ai profili social TikTok e Instagram.</p>
+  <p>Questa versione non effettua l'accesso agli account social e non raccoglie automaticamente statistiche, credenziali o dati personali tramite le API delle piattaforme.</p>
+
+  <h2>3. Conservazione dei dati</h2>
+  <p>I collegamenti inseriti vengono conservati localmente nell'ambiente in cui viene utilizzata l'applicazione. Non vengono inviati automaticamente a Crazy Tales 303 tramite un server centrale.</p>
+
+  <h2>4. Servizi di terze parti</h2>
+  <p>TikTok e Instagram sono piattaforme indipendenti, soggette alle rispettive informative sulla privacy e condizioni d'uso.</p>
+
+  <h2>5. Modifiche future</h2>
+  <p>Qualora vengano introdotte funzionalità di collegamento tramite API ufficiali, questa informativa sarà aggiornata per descrivere i dati richiesti, le finalità, le modalità di trattamento e i tempi di conservazione.</p>
+
+  <h2>6. Diritti degli utenti</h2>
+  <p>Per richieste relative ai dati trattati nell'ambito del progetto, è possibile contattare il gestore tramite i canali ufficiali di Crazy Tales 303.</p>
+</body>
+</html>
+```
